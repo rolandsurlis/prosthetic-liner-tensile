@@ -1,0 +1,11 @@
+parameter,symbol,value,unit,status,description
+c,c,0.04234417585054415,MPa,identified,Ogden coefficient (c1 = c2 = c) of gel and textile matrix
+m,m,2,-,fixed,Ogden exponent (m1 = m; m2 = -m)
+kappa_prime,κ',4.234417585054415,MPa,tied,Bulk-like modulus (FEBio cp) = 100 c
+xi_1,ξ₁,0.027848080937275164,MPa,identified,Fibre stiffness of family 1 (liner longitudinal direction)
+xi_2,ξ₂,0.012733626477616403,MPa,identified,Fibre stiffness of family 2 (liner circumferential direction)
+beta_1,β₁,4.009887066356924,-,identified,Fibre exponent of family 1
+beta_2,β₂,3.1321798242858705,-,identified,Fibre exponent of family 2
+alpha,α,0,-,fixed,FEBio fiber-exp-pow alpha (both families)
+lam0,λ₀,1,-,fixed,FEBio fiber-exp-pow lam0 (both families)
+shell_thickness,,0.5,mm,assumed,Thickness of the textile shell layer

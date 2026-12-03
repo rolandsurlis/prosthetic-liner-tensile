@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use these data or the model, please cite them as below."
+type: dataset
+title: "Tensile behaviour of a fabric-reinforced prosthetic liner: data, model and parameters"
+authors:
+  - family-names: Surlis
+    given-names: Roland
+    affiliation: University of Galway
+license:
+  - CC-BY-4.0
+  - MIT
+keywords:
+  - prosthetic liner
+  - anisotropy
+  - inverse finite element analysis
+  - FEBio
+  - hyperelasticity

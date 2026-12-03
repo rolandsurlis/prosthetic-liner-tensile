@@ -1,0 +1,15 @@
+# Figures written by model/liner_ifea.jl
+results/figures/
+
+# FEBio input and output files
+*.feb
+*.xplt
+*_LOG.txt
+*_DISP.txt
+*_STRESS.txt
+*_FORCE.txt
+
+# Editor and OS files
+.vscode/
+.DS_Store
+*~

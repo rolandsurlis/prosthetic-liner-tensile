@@ -1,0 +1,13 @@
+specimen,file,set,gamma_deg,width_mm,L0_mm,t1_mm,t2_mm,t3_mm,t4_mm,t5_mm,t6_mm,t_mean_mm,crosshead_speed_mm_per_min,max_nominal_stretch
+A0,force_displacement/Liner_charts_DC(A0).csv,orientation,0,35,49.61,4.21,3.80,3.62,4.45,4.28,4.21,4.095,1.5,1.6
+A15,force_displacement/Liner_charts_DC(A15).csv,orientation,15,35,52.00,3.45,3.54,4.10,3.55,3.60,4.11,3.725,1.5,1.6
+A30,force_displacement/Liner_charts_DC(A30).csv,orientation,30,35,50.05,3.22,3.34,3.63,3.21,3.81,4.10,3.552,1.5,1.6
+A45,force_displacement/Liner_charts_DC(A45).csv,orientation,45,35,48.29,3.39,3.29,3.70,3.84,3.85,4.07,3.690,1.5,1.6
+A60,force_displacement/Liner_charts_DC(A60).csv,orientation,60,35,54.53,3.81,3.81,3.36,3.68,3.78,4.17,3.768,1.5,1.6
+A75,force_displacement/Liner_charts_DC(A75).csv,orientation,75,35,49.60,5.69,5.25,4.97,4.46,4.55,4.05,4.828,1.5,1.6
+T1,force_displacement/Liner_charts_DC(T1).csv,orientation; thickness,90,35,46.63,3.98,3.97,3.71,3.96,3.88,3.72,3.870,1.5,1.6
+T3,force_displacement/Liner_charts_DC(T3).csv,thickness,90,35,50.89,5.37,5.08,5.23,4.87,4.77,4.85,5.028,1.5,1.6
+T4,force_displacement/Liner_charts_DC(T4).csv,thickness,90,35,51.97,6.60,6.34,6.42,6.12,5.83,5.59,6.150,1.5,1.69
+T5,force_displacement/Liner_charts_DC(T5).csv,thickness,90,35,52.29,7.36,7.32,7.14,6.87,6.85,6.19,6.955,1.5,1.6
+T5V100_60,force_displacement/Liner_charts_DC(T5V100_60).csv,rate (specimen T5),90,35,52.70,7.36,7.32,7.14,6.87,6.85,6.19,6.955,100,1.6
+T5V150_60,force_displacement/Liner_charts_DC(T5V150_60).csv,rate (specimen T5),90,35,52.31,7.36,7.32,7.14,6.87,6.85,6.19,6.955,150,1.6

@@ -1,0 +1,11 @@
+specimen,gamma_deg,role,RMSE_N,RMSE_percent_of_peak_force
+A0,0,identification,0.062,0.5
+T1,90,identification,0.080,1.0
+T3,90,prediction,1.59,13.1
+T4,90,prediction,2.37,14.2
+T5,90,prediction,5.64,23.8
+A15,15,prediction,0.71,6.1
+A30,30,prediction,3.21,20.0
+A45,45,prediction,1.70,15.7
+A60,60,prediction,3.31,20.6
+A75,75,prediction,1.46,11.9
