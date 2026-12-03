@@ -2,13 +2,12 @@ cff-version: 1.2.0
 message: "If you use these data or the model, please cite them as below."
 type: dataset
 title: "Tensile behaviour of a fabric-reinforced prosthetic liner: data, model and parameters"
+abstract: "Force-displacement data, specimen geometry, an inverse finite element model (Julia/FEBio) and identified material parameters for ten tensile specimens of a fabric-reinforced silicone prosthetic liner, cut at seven orientations and from four positions of differing wall thickness."
 authors:
   - family-names: Surlis
     given-names: Roland
     affiliation: University of Galway
-license:
-  - CC-BY-4.0
-  - MIT
+license: CC-BY-4.0
 keywords:
   - prosthetic liner
   - anisotropy
