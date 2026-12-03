@@ -1,0 +1,9 @@
+[deps]
+Comodo = "59095408-2761-4f7a-bdc2-044e78630271"
+FEBio = "c57eab10-e7d7-41f3-9039-a27761009b26"
+FileIO = "5789e2e9-d7fb-5bc7-8068-2c6fae9b9549"
+LeastSquaresOptim = "0fc2ff8b-aaa3-5acd-a817-1944a5e08891"
+
+[sources]
+Comodo = {rev = "f73eee58a45247f3ae6c84c73ce292f4f1a579e2", url = "https://github.com/COMODO-research/Comodo.jl"}
+FEBio = {rev = "14c55a604d6458fcb5e2b46ffee95c954923dc0f", url = "https://github.com/febiosoftware/FEBio.jl"}
